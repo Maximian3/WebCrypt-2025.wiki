@@ -6,7 +6,7 @@ Use a user-defined password to generate an encryption key.
 Download the encrypted file.
 Decrypt files by entering the correct password.
 Release Highlights:
-Support for files up to 1 GB.
+Support for files up to 100 МB.
 Implementation of advanced encryption algorithms (AES-256).
 Fully web-based interface (no software installation required).
 Future Directions:
