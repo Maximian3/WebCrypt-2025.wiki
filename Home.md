@@ -17,3 +17,5 @@ Improved support for mobile devices.
 Introduction of user accounts to store operation history.
 
 The goal of this release is to simplify data protection for users while ensuring confidentiality.
+
+Test it directly on github :https://maximian3.github.io/WebCrypt-2025/
