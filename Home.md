@@ -14,7 +14,7 @@ Fully web-based interface (no software installation required).
 Future Directions:
 Integration of two-factor authentication for enhanced security.
 Improved support for mobile devices.
-Introduction of user accounts to store operation history.
+
 
 The goal of this release is to simplify data protection for users while ensuring confidentiality.
 
